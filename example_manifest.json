@@ -1,0 +1,46 @@
+[
+  {
+    "scan_id": "scan_001",
+    "file_path": "data/50_30_20_Gain_10_MHz.dat",
+    "start_utc": "2025-06-18T09:15:00Z",
+    "end_utc": "2025-06-18T09:20:00Z",
+    "rf_gain": 50.0,
+    "if_gain": 30.0,
+    "bb_gain": 20.0,
+    "bw_mhz": 10.0,
+    "notes": "Clear sky conditions, good signal"
+  },
+  {
+    "scan_id": "scan_002",
+    "file_path": "data/45_28_18_Gain_10_MHz.dat",
+    "start_utc": "2025-06-18T10:30:00Z",
+    "end_utc": "2025-06-18T10:35:00Z",
+    "rf_gain": 45.0,
+    "if_gain": 28.0,
+    "bb_gain": 18.0,
+    "bw_mhz": 10.0,
+    "notes": "Reduced gain settings for high sun elevation"
+  },
+  {
+    "scan_id": "scan_003",
+    "file_path": "data/40_25_15_Gain_10_MHz.dat",
+    "start_utc": "2025-06-18T11:45:00Z",
+    "end_utc": "2025-06-18T11:50:00Z",
+    "rf_gain": null,
+    "if_gain": null,
+    "bb_gain": null,
+    "bw_mhz": 10.0,
+    "notes": "Gain settings will be parsed from filename"
+  },
+  {
+    "scan_id": "scan_004",
+    "file_path": "data/55_32_22_Gain_20_MHz.dat",
+    "start_utc": "2025-06-19T08:00:00Z",
+    "end_utc": "2025-06-19T08:07:30Z",
+    "rf_gain": 55.0,
+    "if_gain": 32.0,
+    "bb_gain": 22.0,
+    "bw_mhz": 20.0,
+    "notes": "Higher bandwidth test, longer duration"
+  }
+]
